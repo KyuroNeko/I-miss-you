@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message for You</title>
+    <style>
+        body {
+            background-color: #fcfaf9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace;
+            color: #444;
+        }
+
+        .letter-container {
+            max-width: 500px;
+            padding: 30px;
+            line-height: 1.8;
+            border-left: 2px solid #ddd;
+        }
+
+        /* Typewriter Animation */
+        .typewriter h1, .typewriter p {
+            overflow: hidden; 
+            border-right: .15em solid orange; 
+            white-space: nowrap; 
+            margin: 0 auto; 
+            letter-spacing: .10em; 
+            animation: 
+                typing 3.5s steps(40, end),
+                blink-caret .75s step-end infinite;
+        }
+
+        /* Adjusting for multiple lines */
+        .fade-in-text {
+            opacity: 0;
+            animation: fadeIn 3s ease-in 3.5s forwards;
+        }
+
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #444; }
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="letter-container">
+    <div class="typewriter">
+        <h1>I'm still here.</h1>
+    </div>
+    <div class="fade-in-text">
+        <p>Time moves differently when I think about us. I wanted you to know that there’s no rush and no pressure.</p>
+        <p>Some things are worth the silence, and some things are worth the wait—no matter how long that takes.</p>
+        <p>I’ll be right here whenever you’re ready to talk.</p>
+        <p>— Always.</p>
+    </div>
+</div>
+
+</body>
+</html>
